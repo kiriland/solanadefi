@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;700;800&display=swap");
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "daisyui";
@@ -6,8 +7,22 @@
 
 /* Basic Tailwind setup without shadcn-ui theme */
 @layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    background: #0b0e14;
+  }
+
   body {
-    font-family: "Inter Variable", system-ui, sans-serif;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at top left, rgb(55 102 255 / 0.16), transparent 32%),
+      radial-gradient(circle at top right, rgb(92 253 128 / 0.08), transparent 24%),
+      #0b0e14;
+    color: #ecedf6;
+    font-family: "Inter", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

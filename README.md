@@ -68,3 +68,50 @@ my-app/
 - `bun run check-types`: Check TypeScript types across all apps
 - `bun run db:push`: Push schema changes to database
 - `bun run db:studio`: Open database studio UI
+
+
+# Final Walkthrough: Fully Automated DeFi Setup
+
+Your local development and testing environment is now fully automated! You can now deploy, fund your wallet, and start testing with a single command.
+
+## Summary of Completed Work
+- **Automated Funding**: The system now recognizes `9z1eK9Jx81LRFkpLERHfFqz9EA3rneHBECZURBk2ngxm` as your primary testing address.
+- **Dynamic Configuration**: We enabled a feedback loop where the setup script generates local mints and the frontend automatically points to them using `defi-local.json`.
+- **Integrated Scripts**:
+    - `bun run setup:local`: Just runs the deployment and funding logic.
+    - `bun run dev:full`: Runs setup + starts the web and server apps simultaneously.
+
+## Deployment & Testing Guide
+
+### 1. Start the Validator
+Ensure your validator is running with the cloned Oracles as planned:
+```bash
+solana-test-validator \
+  --url "https://api.devnet.solana.com" \
+  --clone FsJ3A3u2vn5cTVofAjvy6y5kwABJAqYWpe4975bi2epH \
+  --clone Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX \
+  --clone HT2PLQBcG5EiCcNSaMHAjSgd9F98ecpATbk4Sk5oYuM \
+  --clone 5cN76Xm2Dtx9MnrQqBDeZZRsWruTTcw37UruznAdSvvE \
+  --clone DBE3N8uNjhKPRHfANdwGvCZghWXyLPdqdSbEW2XFwBiX \
+  --clone 7UVimffxr9ow1uXYxsr4LHAcV58mLzhmwaeKvJ1pjLiE \
+  --reset
+```
+
+### 2. Run the Full Stack
+In a new terminal at the project root, run:
+```bash
+bun run dev:full
+```
+
+### 3. Verify in Phantom
+1. Open your Phantom wallet in the browser.
+2. Ensure you are connected to **Localhost 8899**.
+3. You should see **1,000 units** of 4 different custom tokens (USDT, USDC, bSOL, Bonk).
+4. Navigate to `http://localhost:3001/defi` to begin depositing and borrowing against these assets!
+
+## Troubleshooting
+> [!TIP]
+> If you get a "Connection Refused" error, it means the validator isn't fully booted yet. Give it 5-10 seconds after starting before running `dev:full`.
+
+> [!CAUTION]
+> If you restart the `solana-test-validator` with the `--reset` flag, you MUST run `bun run dev:full` again to recreate the mints and re-initialize the protocol, as the previous on-chain state will be wiped.

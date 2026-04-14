@@ -1,0 +1,30 @@
+{
+  "USDT": {
+    "mint": "6f5e6nXqZQpzFWgd6BokjQm4mHGu1FU5wuV8jVuuN2Gx",
+    "reserve": "J6Weq2q4g9whmuPjwHDR3TxJxNcYDt2oCaR8xCfCtviN",
+    "decimals": 6,
+    "priceFeedAccount": "HT2PLQBcG5EiCcNSaMHAjSgd9F98ecpATbk4Sk5oYuM",
+    "fallbackPriceUsd": 1
+  },
+  "USDC": {
+    "mint": "AZdnf89vnyGiWZosmNT3QU3tQrKN6xHvgadW5kKPR546",
+    "reserve": "8FM5gTHMWieZ9wQ7ADVqPgGeZVUmQfqTwHheeng7579j",
+    "decimals": 6,
+    "priceFeedAccount": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX",
+    "fallbackPriceUsd": 1
+  },
+  "bSOL": {
+    "mint": "6boFjte3ZbsRch8pXMxUaRgkGmqFHGQfHBKSkNXhjMRY",
+    "reserve": "6Ggha7aBqGUhooHpXEJdEt4198CLBb3VCzCq4Rit6sRS",
+    "decimals": 6,
+    "priceFeedAccount": "5cN76Xm2Dtx9MnrQqBDeZZRsWruTTcw37UruznAdSvvE",
+    "fallbackPriceUsd": 150
+  },
+  "Bonk": {
+    "mint": "3kXbghR9EjQucT9TzFLTtU7NZEk5iTeVoD43ekEYE9qc",
+    "reserve": "DuRofpujWjdbzxDTD5nE8ycJFtZMzSTDCDWjLRjLKeox",
+    "decimals": 6,
+    "priceFeedAccount": "DBE3N8uNjhKPRHfANdwGvCZghWXyLPdqdSbEW2XFwBiX",
+    "fallbackPriceUsd": 0.00002
+  }
+}

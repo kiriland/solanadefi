@@ -1,0 +1,14 @@
+{
+  "name": "anchor-defi-project",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "bun run scripts/setup-local.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@solana/web3.js": "^1.95.4",
+    "@solana/spl-token": "^0.4.8",
+    "@my-app/anchor-client": "workspace:*"
+  }
+}
